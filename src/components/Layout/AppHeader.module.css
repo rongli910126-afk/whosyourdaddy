@@ -1,0 +1,100 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 28px;
+  background: var(--td-bg-color-container);
+  border-bottom: 1px solid var(--td-component-stroke);
+  flex-shrink: 0;
+  z-index: 9;
+  backdrop-filter: saturate(180%) blur(8px);
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.titleMain {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--td-text-color-primary);
+  line-height: 1.2;
+}
+
+.titleSub {
+  font-size: 12px;
+  color: var(--td-text-color-placeholder);
+  margin-top: 4px;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.iconButton {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: var(--td-bg-color-component);
+  border: 1px solid var(--td-component-stroke);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--td-text-color-primary);
+  transition: all 0.2s ease;
+}
+
+.iconButton:hover {
+  background: var(--td-bg-color-component-hover);
+  color: var(--td-brand-color);
+  transform: translateY(-1px);
+}
+
+.userCard {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 4px 12px 4px 4px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.userCard:hover {
+  background: var(--td-bg-color-component);
+}
+
+.avatar {
+  flex-shrink: 0;
+}
+
+.userText {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.userName {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--td-text-color-primary);
+}
+
+.userMeta {
+  margin-top: 4px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  color: var(--td-text-color-placeholder);
+}
+
+.dept {
+  font-size: 11px;
+  color: var(--td-text-color-placeholder);
+}

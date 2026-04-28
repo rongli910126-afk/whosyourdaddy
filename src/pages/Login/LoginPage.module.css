@@ -1,0 +1,173 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  background: var(--td-bg-color-page);
+  position: relative;
+}
+
+.themeToggle {
+  position: absolute;
+  top: 24px;
+  right: 28px;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: var(--td-bg-color-container);
+  border: 1px solid var(--td-component-stroke);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--td-text-color-primary);
+  transition: all 0.2s ease;
+  z-index: 10;
+}
+
+.themeToggle:hover {
+  color: var(--td-brand-color);
+  transform: translateY(-1px);
+}
+
+.brandSide {
+  flex: 1.1;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(0, 168, 112, 0.35), transparent 55%),
+    radial-gradient(circle at 80% 80%, rgba(0, 82, 217, 0.55), transparent 50%),
+    linear-gradient(135deg, #0a2a6e, #0052d9 55%, #00956a);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 64px 56px;
+  position: relative;
+  overflow: hidden;
+}
+
+.brandSide::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 32px 32px;
+  pointer-events: none;
+  mask-image: radial-gradient(ellipse at center, #000 30%, transparent 75%);
+}
+
+.brandInner {
+  position: relative;
+  z-index: 1;
+  max-width: 440px;
+}
+
+.brandLogo {
+  width: 64px;
+  height: 64px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 28px;
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.brandTitle {
+  font-size: 32px;
+  font-weight: 600;
+  margin: 0 0 12px;
+  letter-spacing: 1px;
+}
+
+.brandSubtitle {
+  font-size: 13px;
+  letter-spacing: 1.5px;
+  opacity: 0.75;
+  margin: 0 0 36px;
+  text-transform: uppercase;
+}
+
+.brandFeatures {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.brandFeatures li {
+  font-size: 14px;
+  line-height: 2.2;
+  opacity: 0.92;
+}
+
+.brandFooter {
+  position: relative;
+  z-index: 1;
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.formSide {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  background: var(--td-bg-color-page);
+}
+
+.formCard {
+  width: 100%;
+  max-width: 420px;
+  padding: 36px 36px 28px;
+  background: var(--td-bg-color-container);
+  border-radius: 16px;
+  border: 1px solid var(--td-component-stroke);
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.06);
+}
+
+.tabs {
+  --td-bg-color-container: transparent;
+}
+
+.form {
+  margin-top: 12px;
+}
+
+.actions {
+  margin-top: 8px;
+}
+
+.hint {
+  margin-top: 16px;
+  padding: 14px 16px;
+  border-radius: 10px;
+  background: var(--td-bg-color-component);
+  font-size: 13px;
+  color: var(--td-text-color-secondary);
+  line-height: 1.9;
+  border: 1px dashed var(--td-component-stroke);
+}
+
+.hintTitle {
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: var(--td-text-color-primary);
+}
+
+.hint code {
+  background: var(--td-bg-color-container);
+  padding: 1px 6px;
+  border-radius: 4px;
+  font-family: 'JetBrains Mono', Consolas, Menlo, monospace;
+  font-size: 12.5px;
+  color: var(--td-brand-color);
+  margin: 0 1px;
+}
+
+@media (max-width: 960px) {
+  .brandSide {
+    display: none;
+  }
+}

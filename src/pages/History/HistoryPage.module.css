@@ -1,0 +1,118 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.filter {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.search {
+  flex: 1;
+  min-width: 240px;
+  max-width: 420px;
+}
+
+.statusSelect {
+  width: 180px;
+}
+
+.id {
+  font-family: 'JetBrains Mono', Consolas, Menlo, monospace;
+  font-size: 12.5px;
+  color: var(--td-text-color-secondary);
+}
+
+.cellName {
+  font-weight: 500;
+  color: var(--td-text-color-primary);
+}
+
+.muted {
+  color: var(--td-text-color-placeholder);
+  font-size: 13px;
+}
+
+.applicant {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.applicantName {
+  color: var(--td-text-color-primary);
+  font-weight: 500;
+}
+
+.applicantDept {
+  font-size: 12px;
+  color: var(--td-text-color-placeholder);
+}
+
+.detail {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.detailHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--td-component-stroke);
+}
+
+.detailTitle {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--td-text-color-primary);
+}
+
+.detailGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: var(--td-bg-color-component);
+  border: 1px solid var(--td-component-stroke);
+  border-radius: 10px;
+  padding: 14px 16px;
+}
+
+.detailGroupTitle {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--td-text-color-primary);
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+}
+
+.detailRow {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  gap: 16px;
+}
+
+.detailRow > span {
+  color: var(--td-text-color-placeholder);
+  flex-shrink: 0;
+}
+
+.detailRow > strong {
+  color: var(--td-text-color-primary);
+  font-weight: 500;
+  text-align: right;
+  word-break: break-word;
+  max-width: 70%;
+}
+
+.detailReason {
+  flex: 1;
+  text-align: right;
+}

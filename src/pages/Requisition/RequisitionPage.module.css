@@ -1,0 +1,172 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.filter {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.search {
+  flex: 1;
+  min-width: 240px;
+  max-width: 420px;
+}
+
+.categorySelect {
+  width: 200px;
+}
+
+.empty {
+  padding: 40px 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  padding: 18px 18px 16px;
+  border-radius: 14px;
+  background: var(--td-bg-color-component);
+  border: 1px solid var(--td-component-stroke);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgba(0, 82, 217, 0.08);
+  border-color: var(--td-brand-color-light-active);
+}
+
+.cardHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.cardName {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--td-text-color-primary);
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cardSpec {
+  font-size: 13px;
+  color: var(--td-text-color-secondary);
+  margin-bottom: 6px;
+  min-height: 20px;
+}
+
+.cardMeta {
+  font-size: 12px;
+  color: var(--td-text-color-placeholder);
+  margin-bottom: 14px;
+}
+
+.cardFoot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 12px;
+  border-top: 1px dashed var(--td-component-stroke);
+}
+
+.stockBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.stockLabel {
+  font-size: 12px;
+  color: var(--td-text-color-placeholder);
+}
+
+.stockOk {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--td-brand-color);
+}
+
+.stockOk em,
+.stockLow em,
+.stockOut em {
+  font-style: normal;
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--td-text-color-placeholder);
+  margin-left: 4px;
+}
+
+.stockLow {
+  font-size: 18px;
+  font-weight: 700;
+  color: #e37318;
+}
+
+.stockOut {
+  font-size: 18px;
+  font-weight: 700;
+  color: #d54941;
+}
+
+.dialogForm {
+  margin-top: 4px;
+}
+
+.targetInfo {
+  background: var(--td-bg-color-component);
+  border: 1px solid var(--td-component-stroke);
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.targetRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13px;
+}
+
+.targetRow > span {
+  color: var(--td-text-color-placeholder);
+}
+
+.targetRow > strong {
+  color: var(--td-text-color-primary);
+  font-weight: 500;
+}
+
+.targetRow > strong.targetStock {
+  color: var(--td-brand-color);
+  font-weight: 700;
+}
+
+.dialogFooter {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 8px;
+  border-top: 1px solid var(--td-component-stroke);
+  margin-top: 8px;
+}

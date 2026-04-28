@@ -1,0 +1,61 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+@media (max-width: 1280px) {
+  .statsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 720px) {
+  .statsGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.filter {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.search {
+  flex: 1;
+  min-width: 240px;
+  max-width: 420px;
+}
+
+.statusSelect {
+  width: 180px;
+}
+
+.cellName {
+  font-weight: 500;
+  color: var(--td-text-color-primary);
+}
+
+.cellQty {
+  color: var(--td-brand-color);
+  font-size: 16px;
+}
+
+.muted {
+  color: var(--td-text-color-placeholder);
+  font-size: 13px;
+}
+
+.note {
+  font-size: 12px;
+  color: var(--td-text-color-placeholder);
+  margin-top: 2px;
+}

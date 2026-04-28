@@ -1,0 +1,68 @@
+.sider {
+  background: var(--td-bg-color-container);
+  border-right: 1px solid var(--td-component-stroke);
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.menu {
+  flex: 1;
+  min-height: 0;
+  border-right: none;
+  background: transparent;
+  padding-top: 12px;
+  overflow-y: auto;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 20px;
+  border-bottom: 1px solid var(--td-component-stroke);
+}
+
+.logo {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #0052d9, #00a870);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(0, 82, 217, 0.25);
+  flex-shrink: 0;
+}
+
+.title {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+  overflow: hidden;
+}
+
+.titleMain {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--td-text-color-primary);
+  white-space: nowrap;
+}
+
+.titleSub {
+  font-size: 11px;
+  color: var(--td-text-color-placeholder);
+  letter-spacing: 0.4px;
+  white-space: nowrap;
+  margin-top: 2px;
+}
+
+.footerHint {
+  padding: 14px 20px 18px;
+  font-size: 12px;
+  color: var(--td-text-color-placeholder);
+  border-top: 1px solid var(--td-component-stroke);
+  text-align: center;
+}

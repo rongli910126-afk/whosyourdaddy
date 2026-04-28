@@ -1,0 +1,83 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.filter {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.search {
+  flex: 1;
+  min-width: 240px;
+  max-width: 420px;
+}
+
+.categorySelect {
+  width: 200px;
+}
+
+.tableBody {
+  padding: 4px 12px 12px;
+}
+
+.cellName {
+  font-weight: 500;
+  color: var(--td-text-color-primary);
+}
+
+.stock {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+  color: var(--td-text-color-primary);
+}
+
+.stockLow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  color: #d54941;
+}
+
+.threshold {
+  color: var(--td-text-color-secondary);
+}
+
+.muted {
+  color: var(--td-text-color-placeholder);
+  font-size: 13px;
+}
+
+.lowTag {
+  margin-left: 4px;
+}
+
+.dialogForm {
+  margin-top: 4px;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 16px;
+}
+
+.formItemFull {
+  grid-column: 1 / -1;
+}
+
+.dialogFooter {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-top: 8px;
+  border-top: 1px solid var(--td-component-stroke);
+  margin-top: 8px;
+}

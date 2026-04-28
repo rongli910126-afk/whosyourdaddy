@@ -1,0 +1,76 @@
+.stat {
+  position: relative;
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  padding: 20px 22px;
+  background: var(--td-bg-color-container);
+  border: 1px solid var(--td-component-stroke);
+  border-radius: 14px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stat:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+.iconWrap {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  flex-shrink: 0;
+  color: #fff;
+}
+
+.body {
+  flex: 1;
+  min-width: 0;
+}
+
+.label {
+  font-size: 13px;
+  color: var(--td-text-color-placeholder);
+  margin-bottom: 8px;
+  letter-spacing: 0.3px;
+}
+
+.value {
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--td-text-color-primary);
+  line-height: 1.1;
+  font-family: 'DIN', 'Helvetica Neue', sans-serif;
+  letter-spacing: 0.5px;
+}
+
+.hint {
+  font-size: 12px;
+  color: var(--td-text-color-secondary);
+  margin-top: 6px;
+}
+
+.primary .iconWrap {
+  background: linear-gradient(135deg, #0052d9, #4a8df3);
+  box-shadow: 0 6px 16px rgba(0, 82, 217, 0.25);
+}
+
+.success .iconWrap {
+  background: linear-gradient(135deg, #00a870, #2db371);
+  box-shadow: 0 6px 16px rgba(0, 168, 112, 0.25);
+}
+
+.warning .iconWrap {
+  background: linear-gradient(135deg, #e37318, #f5a623);
+  box-shadow: 0 6px 16px rgba(227, 115, 24, 0.25);
+}
+
+.danger .iconWrap {
+  background: linear-gradient(135deg, #d54941, #f56b6b);
+  box-shadow: 0 6px 16px rgba(213, 73, 65, 0.25);
+}
